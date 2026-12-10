@@ -4,6 +4,8 @@ Mac-studion iMac-koneisiin on asennettu MacOS 26 Tahoe. Virallisesti laitteet ei
 
 **Huomioitavaa: MacOS 26 Tahoe on viimeinen MacOS versio, joka tukee Intel Mac-koneita. MacOS 26 ominaisuus -ja tietoturvapäivitykset jatkuvat arviolta vuoden 2028 loppupuolelle. Tämän jälkeen uusien järjestelmäpäivitysten asentaminen on mahdotonta, ja Macit tulisi vaihtaa Apple Silicon Macceihin.**
 
+**[Nämä ohjeet ovat saatavilla myös videomuodossa](https://youtu.be/qZILkDGrUsc)**
+
 ## Tarkista järjestelmäpäivitykset asetuksista, ja asenna mahdolliset päivitykset.
    - Mene Asetukset -> Yleiset -> Järjestelmäpäivitys, tarkista päivitykset ja asenna ne.
    - Huomioi, että automaattiset järjestelmäpäivitykset ovat poistettu käytöstä. Tämä on tarkoituksella, jotta koneet eivät satunnaisesti mene epäkuntoon.
